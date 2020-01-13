@@ -11,6 +11,6 @@ A String splitter util for Java.
 
 Java 8 or later.
 
-Release Notes
+[Release Notes](Release-Notes)
 Technical Pages
 Next Versions and Tasks
