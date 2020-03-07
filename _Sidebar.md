@@ -1,9 +1,9 @@
 - [Home](Home)
   - [Relase Notes](Release-Notes)
   - Technical Pages Home
+    - Strings and String Lists
     - Wrappers (primitives)
     - Dates
-    - Strings
     - Extracting directly to an entity
     - Creating your own Splitter
   - [Next Versions](Next-Versions)
