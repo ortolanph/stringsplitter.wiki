@@ -1,7 +1,7 @@
 - [Home](Home)
   - [Relase Notes](Release-Notes)
-  - Technical Pages Home
-    - Strings and String Lists
+  - [Technical Pages Home](Tech-Pages.md)
+    - [Strings and String Lists](Tech-Pages-Strings.md)
     - Wrappers (primitives)
     - Dates
     - Extracting directly to an entity
