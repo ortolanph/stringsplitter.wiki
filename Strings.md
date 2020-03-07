@@ -1,4 +1,4 @@
-# Splitting String and String Lists
+# Strings
 
 ## String
 
@@ -109,6 +109,6 @@ Will result in:
 ```
 
 
-[Back to Tech Pages](Tech-Pages.md)
+[Back to Tech Pages](Tech-Pages)
 
-[Back to Home](Home.md)
+[Back to Home](Home)

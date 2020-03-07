@@ -13,6 +13,6 @@ Java 8 or later.
 
 ## Contents of this Wiki
 
-* [Release Notes](Main-Release-Notes.md)
-* [Technical Pages](Tech-Pages.md)
-* [Next Versions](Main-Next-Versions.md)
+* [Release Notes](Release-Notes)
+* [Technical Pages](Tech-Pages)
+* [Next Versions](Next-Versions)
