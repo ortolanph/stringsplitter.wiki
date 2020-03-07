@@ -2,13 +2,14 @@
   - [Relase Notes](Release-Notes)
   - [Technical Pages Home](Tech-Pages)
     - [Strings and String Lists](Strings)
-    - Wrappers (primitives)
-    - Dates
-    - Extracting directly to an entity
-    - Creating your own Splitter
+    - [Wrappers (primitives)](Wrappers)
+    - [Dates](Dates)
+    - [Extracting directly to an entity](Entities)
+    - [Creating your custom Splitter](Custom)
   - [Next Versions](Next-Versions)
     - [V3](V3-Tasks)
     - [V4](V4-Tasks)
     - [V4.1](V41-Tasks)
     - [V5 (Under Development)](V5-Tasks)
-    - V6 - To be defined
+    - [V6 - To be defined](V6-Tasks)
+  - [References](References)
