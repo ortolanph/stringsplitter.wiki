@@ -54,5 +54,7 @@
   - [x] Write release notes
   - [x] Merge with master
   - [x] Create a JAR Release
+
+[Back to Next Versions](Next-Versions)
   
 [Back to Home](Home)
