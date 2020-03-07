@@ -7,3 +7,8 @@
     - Extracting directly to an entity
     - Creating your own Splitter
   - [Next Versions](Next-Versions)
+    - [V3](V3-Tasks)
+    - [V4](V$-Tasks)
+    - [V4.1](V41-Tasks)
+    - [V5 (Under Development)](V5-Tasks)
+    - V6 - To be defined
