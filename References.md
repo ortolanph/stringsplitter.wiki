@@ -1,4 +1,4 @@
-## Reference
+# References
 
 [Java Data Types](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
 
@@ -10,3 +10,5 @@
 [Guide to uploading artifacts to the Central Repository](https://maven.apache.org/repository/guide-central-repository-upload.html)
 
 [How to Publish Your Artifacts to Maven Central](https://dzone.com/articles/publish-your-artifacts-to-maven-central)
+
+[Back to Home](Home)
